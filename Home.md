@@ -1,4 +1,5 @@
 `Welcome to Guardian English Wiki!`
+Si buscas por la wiki Española, ve al README.md del repositorio :)
 
 
 # What is Guardian?
