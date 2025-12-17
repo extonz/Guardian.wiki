@@ -1,1 +1,1 @@
-_`Guardian. Producticity at 100%`_
+_`Guardian.`_
